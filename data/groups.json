@@ -1,0 +1,14 @@
+[
+  {
+    "type": "work",
+    "icon": "isax-briefcase",
+    "name": "Công Việc",
+    "sections": ["unit", "personal"]
+  },
+  {
+    "type": "document",
+    "icon": "isax-document-text",
+    "name": "Văn bản",
+    "sections": ["incoming", "outgoing"]
+  }
+]
