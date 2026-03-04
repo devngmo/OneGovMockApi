@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const sidepanelRoutes = require('./routes/sidepanel');
-
+const fileRoute = require('./routes/file');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -13,6 +13,9 @@ app.use(bodyParser.urlencoded({ extended: true }));
 
 // Routes
 app.use('/api/sidepanel', sidepanelRoutes);
+app.use('/workplace/api', sidepanelRoutes);
+app.use('/api/document', sidepanelRoutes);
+app.use('/file/api', fileRoute);
 
 // Error handling middleware
 app.use((err, req, res, next) => {
