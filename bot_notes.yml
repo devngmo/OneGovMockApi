@@ -1,0 +1,7 @@
+notes:
+  - type: project management
+    meta:
+      solution: onegov
+      project_description: this is a mockup API to test OneGov web app on localhost
+      rules:
+        - do not use this for Production mode or testing on Staging
